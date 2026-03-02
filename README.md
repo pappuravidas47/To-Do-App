@@ -54,7 +54,8 @@ git clone https://github.com/your-username/todo-app.git
 
 📸 Screenshot
 
-"Todo App" (Screenshot.png)
+<img width="1920" height="1080" alt="Screenshot" src="https://github.com/user-attachments/assets/d7e6570c-03f7-4239-991e-ff1e76968718" />
+
 
 ---
 
