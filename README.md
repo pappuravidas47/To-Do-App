@@ -7,7 +7,7 @@ This app helps users add, delete and manage daily tasks easily.
 
 🚀 Live Preview
 
-«(Yahan GitHub Pages ka link add karna jab deploy karoge)»
+https://pappuravidas47.github.io/To-Do-App/
 
 ---
 
