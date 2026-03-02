@@ -11,6 +11,12 @@ https://pappuravidas47.github.io/To-Do-App/
 
 ---
 
+📸 Screenshot
+
+<img width="1920" height="1080" alt="Screenshot" src="https://github.com/user-attachments/assets/d7e6570c-03f7-4239-991e-ff1e76968718" />
+
+---
+
 📌 Features
 
 - ➕ Add new tasks
@@ -49,13 +55,6 @@ git clone https://github.com/your-username/todo-app.git
 2. Open the project folder
 3. Double click index.html
 4. App will open in your browser 🎉
-
----
-
-📸 Screenshot
-
-<img width="1920" height="1080" alt="Screenshot" src="https://github.com/user-attachments/assets/d7e6570c-03f7-4239-991e-ff1e76968718" />
-
 
 ---
 
